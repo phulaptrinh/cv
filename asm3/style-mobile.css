@@ -1,0 +1,56 @@
+/* Mobile CSS */
+@media (max-width: 576px) {
+  /* Navbar */
+  .topnav {
+    display: block;
+    text-align: center;
+  }
+  .topnav a {
+    display: block;
+    padding: 8px;
+    margin: 5px 0;
+    border-bottom: 1px solid #ddd;
+  }
+
+  /* Thông tin cá nhân */
+  .section.flex {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* Thông tin nghề nghiệp */
+  .job-section .flex {
+    flex-direction: column; /* chỉ 1 cột */
+  }
+
+  /* Chứng chỉ – Giải thưởng */
+  .certificates .flex {
+    flex-direction: column;
+  }
+  .certificates .card {
+    border-bottom: 1px solid #ddd;
+    border-right: none;
+  }
+
+  /* Dự án */
+  .projects .flex {
+    flex-direction: column;
+  }
+}
+/* Navbar trên mobile */
+.topnav {
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+
+.topnav a {
+  display: block;       /* dàn dọc */
+  padding: 10px 15px;   /* khoảng cách nhỏ hơn */
+  margin: 2px 0;        /* tạo khoảng cách giữa các item */
+  border-bottom: 1px solid #ddd; /* thêm gạch chia nhẹ (tùy chọn) */
+}
+
+.topnav a:last-child {
+  border-bottom: none; /* bỏ gạch cuối */
+}

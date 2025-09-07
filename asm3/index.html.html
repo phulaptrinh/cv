@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - Kim Thiên Phú</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font cho toàn trang -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <!-- Font cho banner -->
+  <link href="https://fonts.googleapis.com/css2?family=Qwitcher+Grypen&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style-tablet.css" media="screen and (min-width: 768px) and (max-width: 991px)">
+  <link rel="stylesheet" href="style-mobile.css" media="screen and (max-width: 767px)">
+
+  <style>
+    
+  </style>
+</head>
+<body>
+  <!-- Banner -->
+<div class="banner">
+  <img src="banner cv.jpg" alt="banner" class="banner-img">
+  
+  <!-- Ảnh avatar tròn -->
+  <div class="avatar-wrapper">
+    <img src="ảnh đại diện.jpg" alt="avatar" class="avatar-img">
+  </div>
+</div>
+
+<!-- Navigation -->
+<div class="topnav">
+  <a href="#info"><i class="fas fa-user"></i> Thông tin</a>
+  <a href="#resume"><i class="fas fa-briefcase"></i> Lý lịch</a>
+  <a href="#cert"><i class="fas fa-certificate"></i> Chứng chỉ</a>
+  <a href="#projects"><i class="fas fa-star"></i> Dự án</a>
+</div>
+
+
+  <!-- Container -->
+  <div class="container">
+
+    <!-- Mục tiêu nghề nghiệp + Thông tin -->
+    <div class="section flex">
+      <div class="card">
+        <h2><i class="fa-solid fa-bullseye"></i>Mục tiêu nghề nghiệp</h2>
+        <p>Mong muốn phát triển bản thân trong lĩnh vực lập trình web, áp dụng kiến thức vào thực tiễn.</p>
+      </div>
+      <!-- Thông tin cá nhân -->
+<div class="card">
+  <h2><i class="fa-solid fa-id-card"></i>Thông tin cá nhân</h2>
+
+  <!-- Form nhập email -->
+  <div id="email-form">
+    <p>Vui lòng nhập email để xem thông tin cá nhân:</p>
+    <input type="email" id="email-input" placeholder="Nhập email" class="form-control mb-2">
+    <button id="submit-email" class="btn btn-primary">Xác nhận</button>
+    <p id="error-msg" style="color:red; font-size:14px;"></p>
+  </div>
+
+  <!-- Container chứa thông tin (ẩn ban đầu) -->
+  <div id="personal-info" class="hide">
+    <p><strong>Ngày sinh:</strong> 20/10/2011</p>
+    <p><strong>Điện thoại:</strong> 0775905101</p>
+    <p><strong>Email:</strong> imphukim12@gmail.com</p>
+    <p><strong>Địa chỉ:</strong> Phú Thọ</p>
+  </div>
+</div>
+    <!-- Kinh nghiệm - Học vấn - Hoạt động -->
+    <div class="section flex">
+      <div class="card">
+        <h2><i class="fa-solid fa-briefcase"></i>Kinh nghiệm</h2>
+        <ul>
+          <li>lập trình 1 trang cv cơ bản</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2><i class="fa-solid fa-graduation-cap"></i>Học vấn</h2>
+        <ul>
+          <li>cấp 1(2017-2022)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2><i class="fa-solid fa-users"></i>Hoạt động</h2>
+        <ul>
+          <li>góp tiền ủng hộ trẻ nhỏ vùng cao</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Sở thích - Ngôn ngữ - Kỹ năng -->
+    <div class="section flex">
+      <div class="card">
+    <h3>Sở thích <i class="fas fa-binoculars"></i></h3>
+    <div class="hobby-list">
+        <div class="hobby-item">
+            <i class="fas fa-gamepad"></i>
+            <p>Chơi game</p>
+        </div>
+        <div class="hobby-item">
+            <i class="fas fa-utensils"></i>
+            <p>Ăn uống</p>
+        </div>
+        <div class="hobby-item">
+            <i class="fas fa-futbol"></i>
+            <p>Thể thao</p>
+        </div>
+    </div>
+</div>
+      <div class="card">
+        <h2><i class="fa-solid fa-language"></i>Ngôn ngữ</h2>
+        <p>Tiếng Anh</p>
+      </div>
+      <div class="card skill-card">
+  <h2><i class="fa-solid fa-screwdriver-wrench"></i>Kỹ năng</h2>
+
+  <!-- HTML CSS -->
+  <div>
+    <h4>HTML & CSS</h4>
+    <button class="skill-toggle">View More</button>
+    <div class="skill-content hide">
+      <p>Lập trình giao diện web cơ bản với HTML & CSS.</p>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <div>
+    <h4>JavaScript</h4>
+    <button class="skill-toggle">View More</button>
+    <div class="skill-content hide">
+      <p>Sử dụng JS để xử lý DOM và sự kiện trên web.</p>
+    </div>
+  </div>
+
+  <!-- NodeJS -->
+  <div>
+    <h4>NodeJS</h4>
+    <button class="skill-toggle">View More</button>
+    <div class="skill-content hide">
+      <p>Làm việc server-side và kết nối cơ sở dữ liệu.</p>
+    </div>
+  </div>
+</div>
+    </div>
+
+    <!-- Chứng chỉ -->
+    <div class="section certificates">
+      <h2><i class="fa-solid fa-certificate"></i>Chứng chỉ - Giải thưởng</h2>
+      <div class="flex">
+      </div>
+    </div>
+
+    <!-- Dự án -->
+    <div class="section projects">
+      <h2><i class="fa-solid fa-diagram-project"></i>Dự án</h2>
+      <div class="flex">
+        <li>cv cá nhân</li>
+        <div class="card"><img src="asm1 pic" alt="Chứng chỉ 1"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Kim Thiên Phú - CV Online
+  </footer>
+  <script>
+  // Regex kiểm tra email
+  const regex = /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+
+  const form = document.getElementById("email-form");
+  const emailInput = document.getElementById("email-input");
+  const errorMsg = document.getElementById("error-msg");
+  const personalInfo = document.getElementById("personal-info");
+  const submitBtn = document.getElementById("submit-email");
+
+  submitBtn.addEventListener("click", () => {
+    const email = emailInput.value.trim();
+    if (!regex.test(email)) {
+      errorMsg.textContent = "Email không hợp lệ. Vui lòng nhập lại!";
+    } else {
+      errorMsg.textContent = "";
+      form.classList.add("hide");
+      personalInfo.classList.remove("hide");
+    }
+  });
+
+  // Chức năng View More / View Less cho kỹ năng
+  const toggles = document.querySelectorAll(".skill-toggle");
+  toggles.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const content = btn.nextElementSibling;
+      if (content.classList.contains("hide")) {
+        content.classList.remove("hide");
+        btn.textContent = "View Less";
+      } else {
+        content.classList.add("hide");
+        btn.textContent = "View More";
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
